@@ -1,0 +1,1504 @@
+{
+  "versao": 4,
+  "descricao": "Banco de palavras e dicas do Investigador V4",
+  "temas": {
+    "objetos": [
+      {
+        "nome": "Relógio",
+        "dica": "Ponteiros"
+      },
+      {
+        "nome": "Guarda-chuva",
+        "dica": "Temporal"
+      },
+      {
+        "nome": "Lanterna",
+        "dica": "Escuridão"
+      },
+      {
+        "nome": "Binóculos",
+        "dica": "Distância"
+      },
+      {
+        "nome": "Bússola",
+        "dica": "Direção"
+      },
+      {
+        "nome": "Câmera",
+        "dica": "Registro"
+      },
+      {
+        "nome": "Fone de ouvido",
+        "dica": "Música"
+      },
+      {
+        "nome": "Teclado",
+        "dica": "Digitação"
+      },
+      {
+        "nome": "Mouse",
+        "dica": "Clique"
+      },
+      {
+        "nome": "Controle remoto",
+        "dica": "Comando"
+      },
+      {
+        "nome": "Microfone",
+        "dica": "Voz"
+      },
+      {
+        "nome": "Mochila",
+        "dica": "Viagem"
+      },
+      {
+        "nome": "Travesseiro",
+        "dica": "Descanso"
+      },
+      {
+        "nome": "Espelho",
+        "dica": "Reflexo"
+      },
+      {
+        "nome": "Chave",
+        "dica": "Acesso"
+      },
+      {
+        "nome": "Cadeado",
+        "dica": "Segurança"
+      },
+      {
+        "nome": "Óculos",
+        "dica": "Visão"
+      },
+      {
+        "nome": "Carteira",
+        "dica": "Documentos"
+      },
+      {
+        "nome": "Calculadora",
+        "dica": "Operação"
+      },
+      {
+        "nome": "Tesoura",
+        "dica": "Recorte"
+      },
+      {
+        "nome": "Martelo",
+        "dica": "Construção"
+      },
+      {
+        "nome": "Furadeira",
+        "dica": "Perfuração"
+      },
+      {
+        "nome": "Ventilador",
+        "dica": "Brisa"
+      },
+      {
+        "nome": "Geladeira",
+        "dica": "Frio"
+      },
+      {
+        "nome": "Liquidificador",
+        "dica": "Mistura"
+      },
+      {
+        "nome": "Xícara",
+        "dica": "Café"
+      },
+      {
+        "nome": "Garrafa",
+        "dica": "Sede"
+      },
+      {
+        "nome": "Skate",
+        "dica": "Manobra"
+      },
+      {
+        "nome": "Bicicleta",
+        "dica": "Pedal"
+      },
+      {
+        "nome": "Capacete",
+        "dica": "Proteção"
+      },
+      {
+        "nome": "Violão",
+        "dica": "Acordes"
+      },
+      {
+        "nome": "Livro",
+        "dica": "Leitura"
+      },
+      {
+        "nome": "Controle de videogame",
+        "dica": "Partida"
+      },
+      {
+        "nome": "Impressora",
+        "dica": "Papel"
+      },
+      {
+        "nome": "Pendrive",
+        "dica": "Arquivos"
+      },
+      {
+        "nome": "Óculos de sol",
+        "dica": "Verão"
+      },
+      {
+        "nome": "Colchão",
+        "dica": "Sono"
+      },
+      {
+        "nome": "Sofá",
+        "dica": "Conforto"
+      },
+      {
+        "nome": "Vela",
+        "dica": "Chama"
+      },
+      {
+        "nome": "Isqueiro",
+        "dica": "Faísca"
+      },
+      {
+        "nome": "Régua",
+        "dica": "Medida"
+      },
+      {
+        "nome": "Pincel",
+        "dica": "Tinta"
+      },
+      {
+        "nome": "Piano",
+        "dica": "Teclas"
+      },
+      {
+        "nome": "Drone",
+        "dica": "Altitude"
+      },
+      {
+        "nome": "Patins",
+        "dica": "Equilíbrio"
+      },
+      {
+        "nome": "Termômetro",
+        "dica": "Temperatura"
+      },
+      {
+        "nome": "Cofre",
+        "dica": "Segredo"
+      },
+      {
+        "nome": "Binóculo",
+        "dica": "Observação"
+      },
+      {
+        "nome": "Panela",
+        "dica": "Cozimento"
+      },
+      {
+        "nome": "Chuveiro",
+        "dica": "Banho"
+      }
+    ],
+    "esportes": [
+      {
+        "nome": "Futebol",
+        "dica": "Estádio"
+      },
+      {
+        "nome": "Basquete",
+        "dica": "Cesta"
+      },
+      {
+        "nome": "Vôlei",
+        "dica": "Rede"
+      },
+      {
+        "nome": "Tênis",
+        "dica": "Raquete"
+      },
+      {
+        "nome": "Natação",
+        "dica": "Piscina"
+      },
+      {
+        "nome": "Boxe",
+        "dica": "Ringue"
+      },
+      {
+        "nome": "Judô",
+        "dica": "Tatame"
+      },
+      {
+        "nome": "Surfe",
+        "dica": "Onda"
+      },
+      {
+        "nome": "Skate",
+        "dica": "Manobra"
+      },
+      {
+        "nome": "Ciclismo",
+        "dica": "Pedal"
+      },
+      {
+        "nome": "Atletismo",
+        "dica": "Pista"
+      },
+      {
+        "nome": "Ginástica artística",
+        "dica": "Acrobacia"
+      },
+      {
+        "nome": "Handebol",
+        "dica": "Gol"
+      },
+      {
+        "nome": "Beisebol",
+        "dica": "Rebatida"
+      },
+      {
+        "nome": "Golfe",
+        "dica": "Tacada"
+      },
+      {
+        "nome": "Esgrima",
+        "dica": "Toque"
+      },
+      {
+        "nome": "Remo",
+        "dica": "Travessia"
+      },
+      {
+        "nome": "Hipismo",
+        "dica": "Montaria"
+      },
+      {
+        "nome": "Fórmula 1",
+        "dica": "Pit stop"
+      },
+      {
+        "nome": "Xadrez",
+        "dica": "Estratégia"
+      },
+      {
+        "nome": "Badminton",
+        "dica": "Peteca"
+      },
+      {
+        "nome": "Rúgbi",
+        "dica": "Contato"
+      },
+      {
+        "nome": "Taekwondo",
+        "dica": "Chute"
+      },
+      {
+        "nome": "escalada",
+        "dica": "Parede"
+      },
+      {
+        "nome": "Patinação",
+        "dica": "Gelo"
+      },
+      {
+        "nome": "Parkour",
+        "dica": "Obstáculo"
+      },
+      {
+        "nome": "MMA",
+        "dica": "Octógono"
+      },
+      {
+        "nome": "Futevôlei",
+        "dica": "Areia"
+      },
+      {
+        "nome": "Arco e flecha",
+        "dica": "Alvo"
+      },
+      {
+        "nome": "Boliche",
+        "dica": "Pinos"
+      },
+      {
+        "nome": "Hóquei",
+        "dica": "Disco"
+      },
+      {
+        "nome": "Polo aquático",
+        "dica": "Touca"
+      },
+      {
+        "nome": "Corrida",
+        "dica": "Maratona"
+      },
+      {
+        "nome": "Crossfit",
+        "dica": "Treino"
+      },
+      {
+        "nome": "Dança esportiva",
+        "dica": "Ritmo"
+      },
+      {
+        "nome": "Levantamento de peso",
+        "dica": "Força"
+      },
+      {
+        "nome": "Tênis de mesa",
+        "dica": "Pingue-pongue"
+      },
+      {
+        "nome": "Canoagem",
+        "dica": "Remo"
+      },
+      {
+        "nome": "Skate street",
+        "dica": "Corrimão"
+      },
+      {
+        "nome": "Paraquedismo",
+        "dica": "Queda livre"
+      }
+    ],
+    "paises": [
+      {
+        "nome": "Brasil",
+        "dica": "Carnaval"
+      },
+      {
+        "nome": "Argentina",
+        "dica": "Tango"
+      },
+      {
+        "nome": "Chile",
+        "dica": "Cordilheira"
+      },
+      {
+        "nome": "Peru",
+        "dica": "Machu Picchu"
+      },
+      {
+        "nome": "México",
+        "dica": "Mariachi"
+      },
+      {
+        "nome": "Canadá",
+        "dica": "Bordo"
+      },
+      {
+        "nome": "Estados Unidos",
+        "dica": "Hollywood"
+      },
+      {
+        "nome": "Japão",
+        "dica": "Tóquio"
+      },
+      {
+        "nome": "China",
+        "dica": "Muralha"
+      },
+      {
+        "nome": "Coreia do Sul",
+        "dica": "K-pop"
+      },
+      {
+        "nome": "Índia",
+        "dica": "Taj Mahal"
+      },
+      {
+        "nome": "Egito",
+        "dica": "Pirâmides"
+      },
+      {
+        "nome": "França",
+        "dica": "Torre Eiffel"
+      },
+      {
+        "nome": "Itália",
+        "dica": "Coliseu"
+      },
+      {
+        "nome": "Espanha",
+        "dica": "Flamenco"
+      },
+      {
+        "nome": "Portugal",
+        "dica": "Azulejos"
+      },
+      {
+        "nome": "Inglaterra",
+        "dica": "Big Ben"
+      },
+      {
+        "nome": "Austrália",
+        "dica": "Canguru"
+      },
+      {
+        "nome": "Alemanha",
+        "dica": "Berlim"
+      },
+      {
+        "nome": "Grécia",
+        "dica": "Mitologia"
+      },
+      {
+        "nome": "Turquia",
+        "dica": "Bósforo"
+      },
+      {
+        "nome": "Marrocos",
+        "dica": "Deserto"
+      },
+      {
+        "nome": "Noruega",
+        "dica": "Fiordes"
+      },
+      {
+        "nome": "Suíça",
+        "dica": "Alpes"
+      },
+      {
+        "nome": "Islândia",
+        "dica": "Vulcões"
+      },
+      {
+        "nome": "Suécia",
+        "dica": "Estocolmo"
+      },
+      {
+        "nome": "Colômbia",
+        "dica": "Café"
+      },
+      {
+        "nome": "Uruguai",
+        "dica": "Mate"
+      },
+      {
+        "nome": "África do Sul",
+        "dica": "Safári"
+      },
+      {
+        "nome": "Tailândia",
+        "dica": "Templos"
+      },
+      {
+        "nome": "Indonésia",
+        "dica": "Bali"
+      },
+      {
+        "nome": "Nova Zelândia",
+        "dica": "Hobbit"
+      },
+      {
+        "nome": "Irlanda",
+        "dica": "Trevo"
+      },
+      {
+        "nome": "Holanda",
+        "dica": "Moinhos"
+      },
+      {
+        "nome": "Cuba",
+        "dica": "Havana"
+      },
+      {
+        "nome": "Jamaica",
+        "dica": "Reggae"
+      },
+      {
+        "nome": "Rússia",
+        "dica": "Moscou"
+      },
+      {
+        "nome": "Ucrânia",
+        "dica": "Kiev"
+      },
+      {
+        "nome": "Arábia Saudita",
+        "dica": "Petróleo"
+      },
+      {
+        "nome": "Singapura",
+        "dica": "Arranha-céus"
+      }
+    ],
+    "comidas": [
+      {
+        "nome": "Pizza",
+        "dica": "Forno"
+      },
+      {
+        "nome": "Hambúrguer",
+        "dica": "Lanche"
+      },
+      {
+        "nome": "Lasanha",
+        "dica": "Camadas"
+      },
+      {
+        "nome": "Sushi",
+        "dica": "Hashi"
+      },
+      {
+        "nome": "Coxinha",
+        "dica": "Festa"
+      },
+      {
+        "nome": "Brigadeiro",
+        "dica": "Granulado"
+      },
+      {
+        "nome": "Feijoada",
+        "dica": "Panela"
+      },
+      {
+        "nome": "Acarajé",
+        "dica": "Azeite"
+      },
+      {
+        "nome": "Tapioca",
+        "dica": "Goma"
+      },
+      {
+        "nome": "Pastel",
+        "dica": "Feira"
+      },
+      {
+        "nome": "Churrasco",
+        "dica": "Brasa"
+      },
+      {
+        "nome": "Macarrão",
+        "dica": "Massa"
+      },
+      {
+        "nome": "Pão de queijo",
+        "dica": "Minas"
+      },
+      {
+        "nome": "Açaí",
+        "dica": "Tigela"
+      },
+      {
+        "nome": "Cachorro-quente",
+        "dica": "Molhos"
+      },
+      {
+        "nome": "Panqueca",
+        "dica": "Recheio"
+      },
+      {
+        "nome": "Risoto",
+        "dica": "Arroz"
+      },
+      {
+        "nome": "Taco",
+        "dica": "Tortilha"
+      },
+      {
+        "nome": "Sorvete",
+        "dica": "Gelado"
+      },
+      {
+        "nome": "Pipoca",
+        "dica": "Cinema"
+      },
+      {
+        "nome": "Moqueca",
+        "dica": "Peixe"
+      },
+      {
+        "nome": "Escondidinho",
+        "dica": "Purê"
+      },
+      {
+        "nome": "Nhoque",
+        "dica": "Domingo"
+      },
+      {
+        "nome": "Waffle",
+        "dica": "Grade"
+      },
+      {
+        "nome": "Brownie",
+        "dica": "Chocolate"
+      },
+      {
+        "nome": "Empada",
+        "dica": "Massa"
+      },
+      {
+        "nome": "Quibe",
+        "dica": "Trigo"
+      },
+      {
+        "nome": "Pastel de nata",
+        "dica": "Portugal"
+      },
+      {
+        "nome": "Pudim",
+        "dica": "Calda"
+      },
+      {
+        "nome": "Canjica",
+        "dica": "Festa junina"
+      },
+      {
+        "nome": "Vatapá",
+        "dica": "Dendê"
+      },
+      {
+        "nome": "Baião de dois",
+        "dica": "Nordeste"
+      },
+      {
+        "nome": "Cuscuz",
+        "dica": "Flocão"
+      },
+      {
+        "nome": "Paella",
+        "dica": "Espanha"
+      },
+      {
+        "nome": "Croissant",
+        "dica": "França"
+      },
+      {
+        "nome": "Panetone",
+        "dica": "Natal"
+      },
+      {
+        "nome": "Ramen",
+        "dica": "Caldo"
+      },
+      {
+        "nome": "Temaki",
+        "dica": "Cone"
+      },
+      {
+        "nome": "Churros",
+        "dica": "Doce de leite"
+      },
+      {
+        "nome": "Fondue",
+        "dica": "Queijo"
+      }
+    ],
+    "filmes": [
+      {
+        "nome": "Titanic",
+        "dica": "Navio"
+      },
+      {
+        "nome": "Avatar",
+        "dica": "Pandora"
+      },
+      {
+        "nome": "Matrix",
+        "dica": "Escolha"
+      },
+      {
+        "nome": "Interestelar",
+        "dica": "Relatividade"
+      },
+      {
+        "nome": "Toy Story",
+        "dica": "Brinquedos"
+      },
+      {
+        "nome": "Shrek",
+        "dica": "Pântano"
+      },
+      {
+        "nome": "O Rei Leão",
+        "dica": "Savanna"
+      },
+      {
+        "nome": "Harry Potter",
+        "dica": "Magia"
+      },
+      {
+        "nome": "Homem-Aranha",
+        "dica": "Teia"
+      },
+      {
+        "nome": "Batman",
+        "dica": "Gotham"
+      },
+      {
+        "nome": "Vingadores",
+        "dica": "Equipe"
+      },
+      {
+        "nome": "Coringa",
+        "dica": "Gotham"
+      },
+      {
+        "nome": "Jurassic Park",
+        "dica": "Ilha"
+      },
+      {
+        "nome": "De Volta para o Futuro",
+        "dica": "Tempo"
+      },
+      {
+        "nome": "Forrest Gump",
+        "dica": "Corrida"
+      },
+      {
+        "nome": "Gladiador",
+        "dica": "Arena"
+      },
+      {
+        "nome": "O Poderoso Chefão",
+        "dica": "Família"
+      },
+      {
+        "nome": "Rocky",
+        "dica": "Treino"
+      },
+      {
+        "nome": "Barbie",
+        "dica": "Rosa"
+      },
+      {
+        "nome": "Oppenheimer",
+        "dica": "Ciência"
+      },
+      {
+        "nome": "Pantera Negra",
+        "dica": "Wakanda"
+      },
+      {
+        "nome": "Frozen",
+        "dica": "Gelo"
+      },
+      {
+        "nome": "Os Incríveis",
+        "dica": "Família"
+      },
+      {
+        "nome": "Piratas do Caribe",
+        "dica": "Mar"
+      },
+      {
+        "nome": "Procurando Nemo",
+        "dica": "Oceano"
+      },
+      {
+        "nome": "Mad Max",
+        "dica": "Deserto"
+      },
+      {
+        "nome": "Velozes e Furiosos",
+        "dica": "Adrenalina"
+      },
+      {
+        "nome": "Coringa: Delírio a Dois",
+        "dica": "Musical"
+      },
+      {
+        "nome": "Duna",
+        "dica": "Areia"
+      },
+      {
+        "nome": "Divertida Mente",
+        "dica": "Emoções"
+      },
+      {
+        "nome": "Up: Altas Aventuras",
+        "dica": "Balões"
+      },
+      {
+        "nome": "Ratatouille",
+        "dica": "Cozinha"
+      },
+      {
+        "nome": "Wall-E",
+        "dica": "Robô"
+      },
+      {
+        "nome": "Kung Fu Panda",
+        "dica": "Artes marciais"
+      },
+      {
+        "nome": "O Show de Truman",
+        "dica": "Reality"
+      },
+      {
+        "nome": "Clube da Luta",
+        "dica": "Regra"
+      },
+      {
+        "nome": "O Senhor dos Anéis",
+        "dica": "Anel"
+      },
+      {
+        "nome": "Missão Impossível",
+        "dica": "Espionagem"
+      },
+      {
+        "nome": "John Wick",
+        "dica": "Ação"
+      },
+      {
+        "nome": "A Origem",
+        "dica": "Sonho"
+      }
+    ],
+    "musicas": [
+      {
+        "nome": "Bohemian Rhapsody",
+        "dica": "Coro"
+      },
+      {
+        "nome": "Billie Jean",
+        "dica": "Passos"
+      },
+      {
+        "nome": "Thriller",
+        "dica": "Dança"
+      },
+      {
+        "nome": "Imagine",
+        "dica": "Piano"
+      },
+      {
+        "nome": "Shape of You",
+        "dica": "Violão"
+      },
+      {
+        "nome": "Blinding Lights",
+        "dica": "Noite"
+      },
+      {
+        "nome": "Despacito",
+        "dica": "Verão"
+      },
+      {
+        "nome": "Evidências",
+        "dica": "Sertanejo"
+      },
+      {
+        "nome": "Faroeste Caboclo",
+        "dica": "Narrativa"
+      },
+      {
+        "nome": "Tempo Perdido",
+        "dica": "Juventude"
+      },
+      {
+        "nome": "Pais e Filhos",
+        "dica": "Família"
+      },
+      {
+        "nome": "Asa Branca",
+        "dica": "Sertão"
+      },
+      {
+        "nome": "Garota de Ipanema",
+        "dica": "Praia"
+      },
+      {
+        "nome": "Cheia de Manias",
+        "dica": "Pagode"
+      },
+      {
+        "nome": "Ai Se Eu Te Pego",
+        "dica": "Dança"
+      },
+      {
+        "nome": "Meteoro",
+        "dica": "Romance"
+      },
+      {
+        "nome": "Anna Júlia",
+        "dica": "Banda"
+      },
+      {
+        "nome": "Meu Abrigo",
+        "dica": "Afeto"
+      },
+      {
+        "nome": "Velha Infância",
+        "dica": "Memória"
+      },
+      {
+        "nome": "Aquarela",
+        "dica": "Infância"
+      },
+      {
+        "nome": "Halo",
+        "dica": "Voz"
+      },
+      {
+        "nome": "Bad Guy",
+        "dica": "Sussurro"
+      },
+      {
+        "nome": "Uptown Funk",
+        "dica": "Groove"
+      },
+      {
+        "nome": "Perfect",
+        "dica": "Casamento"
+      },
+      {
+        "nome": "Smells Like Teen Spirit",
+        "dica": "Grunge"
+      },
+      {
+        "nome": "Tempo",
+        "dica": "Relógio"
+      },
+      {
+        "nome": "Tá Escrito",
+        "dica": "Mensagem"
+      },
+      {
+        "nome": "De Janeiro a Janeiro",
+        "dica": "Dueto"
+      },
+      {
+        "nome": "Pupila",
+        "dica": "Olhar"
+      },
+      {
+        "nome": "Céu Azul",
+        "dica": "Horizonte"
+      },
+      {
+        "nome": "Idiota",
+        "dica": "Sentimento"
+      },
+      {
+        "nome": "Flowers",
+        "dica": "Flores"
+      },
+      {
+        "nome": "Someone Like You",
+        "dica": "Piano"
+      },
+      {
+        "nome": "Viva La Vida",
+        "dica": "Realeza"
+      },
+      {
+        "nome": "Believer",
+        "dica": "Impacto"
+      },
+      {
+        "nome": "Wonderwall",
+        "dica": "Guitarra"
+      },
+      {
+        "nome": "Ai Ai Ai",
+        "dica": "Verão"
+      },
+      {
+        "nome": "Exagerado",
+        "dica": "Romântico"
+      },
+      {
+        "nome": "Pro Dia Nascer Feliz",
+        "dica": "Amanhecer"
+      },
+      {
+        "nome": "Me Adora",
+        "dica": "Atitude"
+      }
+    ],
+    "empregos": [
+      {
+        "nome": "Médico",
+        "dica": "Plantão"
+      },
+      {
+        "nome": "Professor",
+        "dica": "Sala"
+      },
+      {
+        "nome": "Engenheiro",
+        "dica": "Projeto"
+      },
+      {
+        "nome": "Programador",
+        "dica": "Código"
+      },
+      {
+        "nome": "Designer",
+        "dica": "Criação"
+      },
+      {
+        "nome": "Fotógrafo",
+        "dica": "Enquadramento"
+      },
+      {
+        "nome": "Jornalista",
+        "dica": "Apuração"
+      },
+      {
+        "nome": "Advogado",
+        "dica": "Processo"
+      },
+      {
+        "nome": "Arquiteto",
+        "dica": "Planta"
+      },
+      {
+        "nome": "Chef",
+        "dica": "Cozinha"
+      },
+      {
+        "nome": "Garçom",
+        "dica": "Atendimento"
+      },
+      {
+        "nome": "Motorista",
+        "dica": "Trajeto"
+      },
+      {
+        "nome": "Piloto",
+        "dica": "Cabine"
+      },
+      {
+        "nome": "Mecânico",
+        "dica": "Oficina"
+      },
+      {
+        "nome": "Eletricista",
+        "dica": "Fiação"
+      },
+      {
+        "nome": "Encanador",
+        "dica": "Tubulação"
+      },
+      {
+        "nome": "Bombeiro",
+        "dica": "Emergência"
+      },
+      {
+        "nome": "Policial",
+        "dica": "Patrulha"
+      },
+      {
+        "nome": "Dentista",
+        "dica": "Consultório"
+      },
+      {
+        "nome": "Veterinário",
+        "dica": "Animais"
+      },
+      {
+        "nome": "Agricultor",
+        "dica": "Colheita"
+      },
+      {
+        "nome": "Padeiro",
+        "dica": "Madrugada"
+      },
+      {
+        "nome": "Barbeiro",
+        "dica": "Navalha"
+      },
+      {
+        "nome": "Ator",
+        "dica": "Palco"
+      },
+      {
+        "nome": "Músico",
+        "dica": "Ensaio"
+      },
+      {
+        "nome": "Cientista",
+        "dica": "Laboratório"
+      },
+      {
+        "nome": "Bibliotecário",
+        "dica": "Acervo"
+      },
+      {
+        "nome": "Enfermeiro",
+        "dica": "Cuidado"
+      },
+      {
+        "nome": "Contador",
+        "dica": "Impostos"
+      },
+      {
+        "nome": "Biólogo",
+        "dica": "Natureza"
+      },
+      {
+        "nome": "Astronauta",
+        "dica": "Órbita"
+      },
+      {
+        "nome": "Bombeiro civil",
+        "dica": "Prevenção"
+      },
+      {
+        "nome": "Entregador",
+        "dica": "Pacote"
+      },
+      {
+        "nome": "Jardineiro",
+        "dica": "Podas"
+      },
+      {
+        "nome": "Maquiador",
+        "dica": "Pincéis"
+      },
+      {
+        "nome": "Personal trainer",
+        "dica": "Série"
+      },
+      {
+        "nome": "Juiz",
+        "dica": "Tribunal"
+      },
+      {
+        "nome": "Pescador",
+        "dica": "Maré"
+      },
+      {
+        "nome": "Influenciador",
+        "dica": "Seguidores"
+      },
+      {
+        "nome": "Técnico de informática",
+        "dica": "Manutenção"
+      }
+    ],
+    "marcas": [
+      {
+        "nome": "Toyota",
+        "dica": "Estrada"
+      },
+      {
+        "nome": "Ferrari",
+        "dica": "Velocidade"
+      },
+      {
+        "nome": "Lamborghini",
+        "dica": "Exótico"
+      },
+      {
+        "nome": "Porsche",
+        "dica": "Curvas"
+      },
+      {
+        "nome": "BMW",
+        "dica": "Sedã"
+      },
+      {
+        "nome": "Mercedes-Benz",
+        "dica": "Luxo"
+      },
+      {
+        "nome": "Ford",
+        "dica": "Picape"
+      },
+      {
+        "nome": "Chevrolet",
+        "dica": "Garagem"
+      },
+      {
+        "nome": "Volkswagen",
+        "dica": "Hatch"
+      },
+      {
+        "nome": "Honda",
+        "dica": "Motor"
+      },
+      {
+        "nome": "Yamaha",
+        "dica": "Duas rodas"
+      },
+      {
+        "nome": "Jeep",
+        "dica": "Trilha"
+      },
+      {
+        "nome": "Nike",
+        "dica": "Quadra"
+      },
+      {
+        "nome": "Adidas",
+        "dica": "Três listras"
+      },
+      {
+        "nome": "Puma",
+        "dica": "Salto"
+      },
+      {
+        "nome": "Vans",
+        "dica": "Skate"
+      },
+      {
+        "nome": "Lacoste",
+        "dica": "Polo"
+      },
+      {
+        "nome": "Levi's",
+        "dica": "Jeans"
+      },
+      {
+        "nome": "Gucci",
+        "dica": "Passarela"
+      },
+      {
+        "nome": "Zara",
+        "dica": "Vitrine"
+      },
+      {
+        "nome": "Apple",
+        "dica": "Ecossistema"
+      },
+      {
+        "nome": "Samsung",
+        "dica": "Tela"
+      },
+      {
+        "nome": "Sony",
+        "dica": "PlayStation"
+      },
+      {
+        "nome": "Microsoft",
+        "dica": "Windows"
+      },
+      {
+        "nome": "Google",
+        "dica": "Busca"
+      },
+      {
+        "nome": "Nintendo",
+        "dica": "Controle"
+      },
+      {
+        "nome": "Netflix",
+        "dica": "Maratona"
+      },
+      {
+        "nome": "Coca-Cola",
+        "dica": "Refresco"
+      },
+      {
+        "nome": "McDonald's",
+        "dica": "Drive-thru"
+      },
+      {
+        "nome": "Nescau",
+        "dica": "Café da manhã"
+      },
+      {
+        "nome": "Lego",
+        "dica": "Blocos"
+      },
+      {
+        "nome": "Ray-Ban",
+        "dica": "Armação"
+      },
+      {
+        "nome": "Asus",
+        "dica": "Notebook"
+      },
+      {
+        "nome": "Acer",
+        "dica": "Computador"
+      },
+      {
+        "nome": "Intel",
+        "dica": "Processador"
+      },
+      {
+        "nome": "AMD",
+        "dica": "Ryzen"
+      },
+      {
+        "nome": "Logitech",
+        "dica": "Periféricos"
+      },
+      {
+        "nome": "Razer",
+        "dica": "Setup"
+      },
+      {
+        "nome": "O Boticário",
+        "dica": "Perfume"
+      },
+      {
+        "nome": "Havaianas",
+        "dica": "Chinelo"
+      }
+    ],
+    "personagens": [
+      {
+        "nome": "Mario",
+        "dica": "Bigode"
+      },
+      {
+        "nome": "Sonic",
+        "dica": "Velocidade"
+      },
+      {
+        "nome": "Pikachu",
+        "dica": "Eletricidade"
+      },
+      {
+        "nome": "Batman",
+        "dica": "Morcego"
+      },
+      {
+        "nome": "Superman",
+        "dica": "Krypton"
+      },
+      {
+        "nome": "Homem de Ferro",
+        "dica": "Armadura"
+      },
+      {
+        "nome": "Hulk",
+        "dica": "Raiva"
+      },
+      {
+        "nome": "Darth Vader",
+        "dica": "Galáxia"
+      },
+      {
+        "nome": "Yoda",
+        "dica": "Sabedoria"
+      },
+      {
+        "nome": "Goku",
+        "dica": "Kamehameha"
+      },
+      {
+        "nome": "Naruto",
+        "dica": "Ninja"
+      },
+      {
+        "nome": "Luffy",
+        "dica": "Pirata"
+      },
+      {
+        "nome": "Bob Esponja",
+        "dica": "Abacaxi"
+      },
+      {
+        "nome": "Patrick",
+        "dica": "Estrela"
+      },
+      {
+        "nome": "Scooby-Doo",
+        "dica": "Mistério"
+      },
+      {
+        "nome": "Shaggy",
+        "dica": "Fome"
+      },
+      {
+        "nome": "Mickey Mouse",
+        "dica": "Orelhas"
+      },
+      {
+        "nome": "Elsa",
+        "dica": "Gelo"
+      },
+      {
+        "nome": "Woody",
+        "dica": "Xerife"
+      },
+      {
+        "nome": "Buzz Lightyear",
+        "dica": "Espaço"
+      },
+      {
+        "nome": "Deadpool",
+        "dica": "Quarta parede"
+      },
+      {
+        "nome": "Wolverine",
+        "dica": "Garras"
+      },
+      {
+        "nome": "Mulher-Maravilha",
+        "dica": "Laço"
+      },
+      {
+        "nome": "Shrek",
+        "dica": "Pântano"
+      },
+      {
+        "nome": "Minion",
+        "dica": "Amarelo"
+      },
+      {
+        "nome": "Barbie",
+        "dica": "Rosa"
+      },
+      {
+        "nome": "Gru",
+        "dica": "Vilão"
+      },
+      {
+        "nome": "Dory",
+        "dica": "Memória"
+      },
+      {
+        "nome": "Stitch",
+        "dica": "Experimento"
+      },
+      {
+        "nome": "Hello Kitty",
+        "dica": "Laço"
+      },
+      {
+        "nome": "Crash Bandicoot",
+        "dica": "Frutas"
+      },
+      {
+        "nome": "Lara Croft",
+        "dica": "Relíquias"
+      },
+      {
+        "nome": "Kratos",
+        "dica": "Mitologia"
+      },
+      {
+        "nome": "Kirby",
+        "dica": "Inalação"
+      },
+      {
+        "nome": "Pernalonga",
+        "dica": "Cenoura"
+      },
+      {
+        "nome": "Tom",
+        "dica": "Gato"
+      },
+      {
+        "nome": "Jerry",
+        "dica": "Rato"
+      },
+      {
+        "nome": "Po",
+        "dica": "Kung fu"
+      },
+      {
+        "nome": "Aang",
+        "dica": "Avatar"
+      },
+      {
+        "nome": "Wednesday Addams",
+        "dica": "Sombrio"
+      }
+    ]
+  }
+}
